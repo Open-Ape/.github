@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: General questions and contributor coordination
+    url: https://discord.gg/NeUzz78wzC
+    about: No game files are included. You need your own copy of the game.
+  - name: Find the right Open-Ape project
+    url: https://github.com/Open-Ape/.github/blob/main/SUPPORT.md
+    about: Find supported editions, public build instructions and the right issue tracker.
+  - name: Report a security concern privately
+    url: https://github.com/Open-Ape/.github/blob/main/SECURITY.md
+    about: Keep sensitive information out of public issues.

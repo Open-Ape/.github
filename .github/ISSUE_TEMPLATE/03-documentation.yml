@@ -1,0 +1,28 @@
+name: Documentation correction
+description: Flag a broken link, outdated status or unclear instruction.
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        No game files are included. You need your own copy of the game.
+        Please link to public project pages only.
+  - type: input
+    id: page
+    attributes:
+      label: Which page and section?
+      description: Paste the page link and heading or identify the badge.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is unclear or incorrect?
+      description: For progress figures, give the region, revision and measure shown on each page.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested correction or source
+      description: A sentence or a link to supporting evidence is enough.
