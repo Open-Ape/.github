@@ -13,7 +13,7 @@ Original code only: no game files are ever included, and you always need your ow
 
 | Project | What it is | Status |
 |---|---|---|
-| [ae3-decomp](https://github.com/Open-Ape/ae3-decomp) | Matching decompilation of Ape Escape 3 (PS2): the game's code rebuilt as C that compiles to the same bytes as the original | [![Code](https://bytematch.dev/Open-Ape/ae3-decomp.svg?mode=shield&label=Code&measure=matched_code_percent)](https://bytematch.dev/Open-Ape/ae3-decomp) [![Functions](https://bytematch.dev/Open-Ape/ae3-decomp.svg?mode=shield&label=Functions&measure=matched_functions)](https://bytematch.dev/Open-Ape/ae3-decomp) |
+| [ae3-decomp](https://github.com/Open-Ape/ae3-decomp) | Matching decompilation of Ape Escape 3 (PS2): the game's code rebuilt as C that compiles to the same bytes as the original | [![NTSC-U code](https://bytematch.dev/Open-Ape/ae3-decomp.svg?mode=shield&label=NTSC-U%20code&measure=matched_code_percent&version=SCUS_975.01)](https://github.com/Open-Ape/ae3-decomp#status) [![PAL code](https://bytematch.dev/Open-Ape/ae3-decomp.svg?mode=shield&label=PAL%20code&measure=matched_code_percent&version=SCES_536.42)](https://github.com/Open-Ape/ae3-decomp#status) |
 | Ape Escape 3 for PC | A native port built from ae3-decomp: the game's own code compiled for PC with its own renderer, no emulation | Planned |
 | Open-Ape launcher | Point it at your own disc and play | Planned |
 | [reape3](https://github.com/Open-Ape/reape3) | Research tool: a static recompilation of Ape Escape 3 used to trace and check how the real game behaves | Runs, slow; not the PC version |
