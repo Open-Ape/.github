@@ -13,22 +13,24 @@ Original code only: no game files are ever included, and you always need your ow
 
 | Project | What it is | Status |
 |---|---|---|
-| [ae3-decomp](https://github.com/Open-Ape/ae3-decomp) | Matching decompilation of Ape Escape 3 (PS2): the game's code rebuilt as C that compiles to the same bytes as the original | [![NTSC-U code](https://bytematch.dev/Open-Ape/ae3-decomp.svg?mode=shield&label=NTSC-U%20code&measure=matched_code_percent&version=SCUS_975.01)](https://github.com/Open-Ape/ae3-decomp#status) [![PAL code](https://bytematch.dev/Open-Ape/ae3-decomp.svg?mode=shield&label=PAL%20code&measure=matched_code_percent&version=SCES_536.42)](https://github.com/Open-Ape/ae3-decomp#status) |
-| Ape Escape 3 for PC | A native port built from ae3-decomp: the game's own code compiled for PC with its own renderer, no emulation | Planned |
-| Open-Ape launcher | Point it at your own disc and play | Planned |
-| [reape3](https://github.com/Open-Ape/reape3) | Research tool: a static recompilation of Ape Escape 3 used to trace and check how the real game behaves | Runs, slow; not the PC version |
+| [ae3-decomp](https://github.com/Open-Ape/ae3-decomp) | Matching decompilation of Ape Escape 3 (PS2): the game's code rebuilt as C and C++ that compiles to the same bytes as the original, for the American, European and Japanese version | [![NTSC-U code](https://bytematch.dev/Open-Ape/ae3-decomp.svg?mode=shield&label=NTSC-U%20code&measure=matched_code_percent&version=SCUS_975.01)](https://bytematch.dev/Open-Ape/ae3-decomp/SCUS_975.01) [![PAL code](https://bytematch.dev/Open-Ape/ae3-decomp.svg?mode=shield&label=PAL%20code&measure=matched_code_percent&version=SCES_536.42)](https://bytematch.dev/Open-Ape/ae3-decomp/SCES_536.42) [![NTSC-J code](https://bytematch.dev/Open-Ape/ae3-decomp.svg?mode=shield&label=NTSC-J%20code&measure=matched_code_percent&version=SCPS_150.96)](https://bytematch.dev/Open-Ape/ae3-decomp/SCPS_150.96) |
+| [ae3-port](https://github.com/Open-Ape/ae3-port) | **Ape Escape 3 for PC**: the game's own code from ae3-decomp, compiled for Windows, with a renderer of its own. No emulation and no BIOS | In early development, [stage 1 of 6](https://github.com/Open-Ape/ae3-port#state). Nothing to play yet |
+| Open-Ape launcher | **The launcher** for every Ape Escape game that gets a port. It recognises the disc image you made from your own copy and starts the game | In work |
+| [reape3](https://github.com/Open-Ape/reape3) | Research tool: a static recompilation of Ape Escape 3 used to trace and check how the real game behaves | Runs; not the PC version |
 
-Ape Escape 2 and Ape Escape: Pumped & Primed (and maybe Ape Escape 1) may follow later on the same launcher; nothing
-has been started for them yet.
+Ape Escape 2 and Ape Escape: Pumped & Primed (and maybe Ape Escape 1) may follow later, each with a decompilation and a port
+of its own, on the same launcher. Nothing has been started for them yet.
 
 ## How it fits together
 
-- **ae3-decomp** rebuilds the game's code as readable source, function by function, checked byte for byte.
-- The **PC port** compiles that source as a normal PC program, the way OpenGOAL and OpenRAC brought their games
-  to PC, with its own renderer, so widescreen, high resolutions and mods become possible.
-- The **launcher** will tie it together: it uses the game files from your own disc, so nothing from the game is
+- **ae3-decomp** rebuilds the game's code as readable source, function by function, checked byte for byte. Every function
+  matches in all three versions since December 2026. Names and types come next.
+- **ae3-port** compiles that source for the PC, the way OpenGOAL and OpenRAC brought their games to PC. Where the game
+  talked to PlayStation 2 hardware, new code takes over, so widescreen, high resolutions and mods become possible.
+- The **Open-Ape launcher** ties it together. The game's data stays on your own disc image, so nothing from the game is
   ever distributed.
-- **reape3** runs the original program on a model of the PlayStation 2; it helps research but is not the PC version.
+- **reape3** runs the original program on a model of the PlayStation 2. Its recordings show whether the port does the same
+  as the original. It is not the PC version.
 
 ## Contributing
 
