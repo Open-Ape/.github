@@ -6,16 +6,28 @@
 Original code only: no game files are ever included, and you always need your own copy of the game.</p>
 
 <p align="center">
+<a href="https://github.com/Open-Ape/open-ape/releases"><img src="https://img.shields.io/github/v/release/Open-Ape/open-ape?include_prereleases&label=Play%3A%20get%20the%20launcher&style=for-the-badge&color=2ea043" alt="Play: get the launcher" height="40"></a>
+</p>
+
+<p align="center">
 <a href="https://discord.gg/NeUzz78wzC"><img src="https://img.shields.io/badge/Discord-join%20us-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
 </p>
+
+## Play
+
+**Ape Escape 3** runs on Windows, from the image of your own disc (American version). Get the
+[launcher](https://github.com/Open-Ape/open-ape/releases), choose the image, press *Get Ape Escape 3*, then *Play*.
+
+It is a **first test version** and can stop in the middle of a level. What was tried by a person, what only by a script and what
+nobody has tried yet [is written down openly](https://github.com/Open-Ape/ae3-port#state).
 
 ## Projects
 
 | Project | What it is | Status |
 |---|---|---|
 | [ae3-decomp](https://github.com/Open-Ape/ae3-decomp) | Matching decompilation of Ape Escape 3 (PS2): the game's code rebuilt as C and C++ that compiles to the same bytes as the original, for the American, European and Japanese version | [![NTSC-U](https://bytematch.dev/Open-Ape/ae3-decomp.svg?mode=shield&label=NTSC-U&measure=matched_code_percent&version=SCUS_975.01)](https://bytematch.dev/Open-Ape/ae3-decomp/SCUS_975.01) [![PAL](https://bytematch.dev/Open-Ape/ae3-decomp.svg?mode=shield&label=PAL&measure=matched_code_percent&version=SCES_536.42)](https://bytematch.dev/Open-Ape/ae3-decomp/SCES_536.42) [![NTSC-J](https://bytematch.dev/Open-Ape/ae3-decomp.svg?mode=shield&label=NTSC-J&measure=matched_code_percent&version=SCPS_150.96)](https://bytematch.dev/Open-Ape/ae3-decomp/SCPS_150.96) |
-| [ae3-port](https://github.com/Open-Ape/ae3-port) | **Ape Escape 3 for PC**: the game's own code from ae3-decomp, compiled for Windows, with a renderer of its own. No emulation and no BIOS | In development, [stage 4 of 6](https://github.com/Open-Ape/ae3-port#state). Playable in large parts on my PC, no download yet. [What was tried and what was not](https://github.com/Open-Ape/ae3-port#tried-and-not-tried-yet) |
-| [open-ape](https://github.com/Open-Ape/open-ape) | **The launcher** for every Ape Escape game that gets a port. It recognises the disc image you made from your own copy and starts the game | Recognises Ape Escape 3 discs; no game to start yet |
+| [ae3-port](https://github.com/Open-Ape/ae3-port) | **Ape Escape 3 for PC**: the game's own code from ae3-decomp, compiled for Windows, with a renderer of its own. No emulation and no BIOS | First test version, [stage 4 of 6](https://github.com/Open-Ape/ae3-port#state). [What was tried and what was not](https://github.com/Open-Ape/ae3-port#tried-and-not-tried-yet) |
+| [open-ape](https://github.com/Open-Ape/open-ape) | **The launcher** for every Ape Escape game that gets a port. It recognises the disc image you made from your own copy, gets the port and starts it | [**Download**](https://github.com/Open-Ape/open-ape/releases): plays the American version of Ape Escape 3 |
 | [reape3](https://github.com/Open-Ape/reape3) | Static recompilation of Ape Escape 3, used as a research tool to trace and check how the real game behaves | Playable on my PC, **not finished**: accuracy, speed and the rest of the game are still being worked on. Not the PC version |
 
 Ape Escape 2 and Ape Escape: Pumped & Primed (and maybe Ape Escape 1) may follow later, each with a decompilation and a port
