@@ -18,9 +18,9 @@ Original code only: no game files are ever included, and you always need your ow
 **Ape Escape 3** runs on Windows, from the image of your own disc (American version). Get the
 [launcher](https://github.com/Open-Ape/open-ape/releases), choose the image, press *Get Ape Escape 3*, then *Play*.
 
-It is an **early test version**. One person has played 19 of the 21 stages and five of the eight boss fights so far, in almost
-three hours, and the game never stopped. What was tried by a person, what only by a script and what nobody has tried yet
-[is written down openly](https://github.com/Open-Ape/ae3-port#state).
+It is an **early test version**, but it can be played to its end: a player has gone from a new game through both ends, with every
+monkey of the stages, in a good six hours, and the game never stopped. What was tried by a person, what only by a script and what
+nobody has tried yet [is written down openly](https://github.com/Open-Ape/ae3-port#state).
 
 ## Projects
 
